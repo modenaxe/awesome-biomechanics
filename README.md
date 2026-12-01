@@ -788,6 +788,9 @@ Allows visualisation of c3d contents and basic processing, such as filtering and
 💻 [website](https://pypi.org/project/hipose/) |
 💾 [source](https://github.com/ManuelPalermo/HumanInertialPose)
 
+* **Step-Scope** by Mohamed Eyad et al. (2023; ROS 2 port 2026). Open-source smart insole (5 FSRs, 2 IMUs, ESP8266) with ROS 2 Jazzy nodes for a live plantar-pressure heat map, centre of pressure, gait phases, heel strike / toe off, stride time and cadence. Includes a recorded walk as a ROS 2 bag to try it without hardware (Python :snake:).</br>
+💾 [source](https://github.com/mohamedeyaad/Step-Scope)
+
 #### 2D video analysis
 
 * **Sports2D** by David Pagnon. Automatically compute 2D human pose and angles from a video or a webcam, all the way to OpenSim inverse kinematics.</br>
