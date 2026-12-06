@@ -794,6 +794,9 @@ Allows visualisation of c3d contents and basic processing, such as filtering and
 💾 [source](https://github.com/davidpagnon/Sports2D/) 
 📄 [protocol paper](https://joss.theoj.org/papers/10.21105/joss.06849) |
 
+* **pose-angles** by Axel Sports AI. Measure joint angles (knee, elbow, hip, shoulder, trunk lean…) frame by frame on any sports video with MediaPipe, in one command: annotated video, CSV and GIF. Landmarks are scaled by image size so angles stay true on 16:9 and portrait videos, and hidden joints return None instead of a guess. MIT, numpy only.</br>
+💾 [source](https://github.com/AxelSportsAI/pose-angles) |
+
 * **Kinovea** by Joan Charmant. Kinovea is a video player for sport analysis. It provides a set of tools to capture, slow down, study, compare, annotate and measure technical performances.</br>
 💻 [website](https://www.kinovea.org/) |
 💾 [source](https://github.com/Kinovea/Kinovea) |
